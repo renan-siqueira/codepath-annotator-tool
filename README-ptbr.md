@@ -1,5 +1,7 @@
 # Codepath Annotator
 
+📖 Leia este documento em outros idiomas: [English](./README.md)
+
 Uma ferramenta de apoio simples e flexível para **anotar arquivos de código** com seu path relativo na primeira linha.  
 Útil para rastreabilidade, auditoria e para entender rapidamente onde cada arquivo está localizado dentro de um projeto.
 

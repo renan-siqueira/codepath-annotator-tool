@@ -1,5 +1,7 @@
 # Codepath Annotator
 
+📖 Read this document in other languages: [Português](./README-ptbr.md)
+
 A simple and flexible support tool to **annotate code files** with their relative path on the first line.  
 Useful for traceability, auditing, and quickly understanding where each file is located within a project.
 
