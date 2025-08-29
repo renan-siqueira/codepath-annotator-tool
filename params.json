@@ -1,0 +1,10 @@
+{
+  "input_path": "examples",
+  "extensions": [".ts", ".tsx", ".py"],
+  "comment_styles": {
+    ".ts": "//",
+    ".tsx": "//",
+    ".py": "#"
+  },
+  "default_comment": "//"
+}
